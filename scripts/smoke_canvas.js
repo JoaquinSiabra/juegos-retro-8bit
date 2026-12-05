@@ -1,4 +1,4 @@
-// Prueba sin navegador de un juego Canvas de un solo fichero (como la plantilla Plumín).
+// Prueba sin navegador de un juego Canvas de un solo fichero (como la plantilla Plumoncio).
 //
 //   node smoke_canvas.js juego.html [--frames 3000] [--keys "10:Space,60:+ArrowRight,200:-ArrowRight"]
 //          [--expose "state,score,lives,P"]

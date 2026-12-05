@@ -5,7 +5,7 @@ description: Crea videojuegos web de estética 8 bits / ZX Spectrum (plataformas
 
 # Juegos retro de 8 bits (estética ZX Spectrum)
 
-Recoge lo aprendido en dos proyectos: un **plataformas en Phaser 3** (640×360, cuatro pantallas probadas con Playwright) y **Plumín** (Canvas puro, 256×192, un solo HTML publicado como artefacto). Úsala para cualquier juego nuevo de ese estilo, para ampliar uno existente o para empaquetarlo.
+Recoge lo aprendido en dos proyectos: un **plataformas en Phaser 3** (640×360, cuatro pantallas probadas con Playwright) y **Plumoncio** (Canvas puro, 256×192, un solo HTML publicado como artefacto). Úsala para cualquier juego nuevo de ese estilo, para ampliar uno existente o para empaquetarlo.
 
 Scripts en `scripts/` y plantilla en `assets/`. Llámalos por la ruta absoluta de la skill (`S=<carpeta de la skill>/scripts`).
 
@@ -22,7 +22,7 @@ Scripts en `scripts/` y plantilla en `assets/`. Llámalos por la ruta absoluta d
    | 960×540 | ×2 | sprites pequeños | más 16 bits que Spectrum; pantallas enormes de llenar |
 
 3. **Motor.** Ventajas e inconvenientes, dichos de forma explícita:
-   - **Canvas puro**: unos KB, control total del píxel, un solo fichero de unas 400 líneas. Todo es a mano: física, animación, escenas. Ideal para demos de una pantalla y artefactos. Parte de `assets/plantilla-canvas-plumin.html`.
+   - **Canvas puro**: unos KB, control total del píxel, un solo fichero de unas 400 líneas. Todo es a mano: física, animación, escenas. Ideal para demos de una pantalla y artefactos. Parte de `assets/plantilla-canvas-plumoncio.html`.
    - **Phaser 3** (~1 MB): física Arcade, animaciones, escenas, entrada unificada (teclado, mando, táctil), escalado y mapas de Tiled. Compensa si el juego va a crecer (varias pantallas, mecánicas, enemigos con comportamiento). Configúralo con `pixelArt: true`, `roundPixels: true` y zoom entero, y pon la fuente del marcador a su tamaño nativo.
    - Si el usuario no programa, el lenguaje le da igual: elige tú y justifícalo.
 

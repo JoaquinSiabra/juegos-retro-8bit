@@ -1,4 +1,4 @@
-# Ejemplo para scripts/sprites_texto.py: el pajarillo de Plumín y una avispa, 16x16.
+# Ejemplo para scripts/sprites_texto.py: el pajarillo de Plumoncio y una avispa, 16x16.
 # Un color por sprite sobre transparente (regla del Spectrum); "." es transparente.
 PALETA = {"C": "#00ffff", "Y": "#ffff00"}
 TAM = 16

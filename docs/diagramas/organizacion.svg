@@ -2,7 +2,7 @@
 <defs><marker id="m-e47" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A8A90"/></marker></defs>
 <rect x="-24" y="812" width="1756" height="778" fill="#111114"/>
 <rect x="0" y="852" width="792" height="714" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
-<text x="12" y="844" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Canvas (Plumín): un index.html, un solo &lt;script&gt;</text>
+<text x="12" y="844" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Canvas (Plumoncio): un index.html, un solo &lt;script&gt;</text>
 <rect x="856" y="852" width="852" height="714" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
 <text x="868" y="844" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Phaser 3 (juego de plataformas): carpeta con escenas, niveles y recursos</text>
 <path d="M124.0 1000V1064" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>

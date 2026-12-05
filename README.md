@@ -4,7 +4,7 @@ Skill de Claude para hacer juegos web de 8 bits con estética ZX Spectrum (plata
 
 Página del proyecto, con los diagramas y el juego de ejemplo: <https://joaquinsiabra.github.io/juegos-retro-8bit/> (fuente en `docs/`).
 
-![Plumín, el juego de ejemplo](docs/plumin.png)
+![Plumoncio, el juego de ejemplo](docs/plumoncio.png)
 
 ## Contenido
 
@@ -16,8 +16,8 @@ Página del proyecto, con los diagramas y el juego de ejemplo: <https://joaquins
 | `scripts/smoke_canvas.js` | Ejecuta un juego Canvas de un fichero sin navegador, con teclas simuladas |
 | `scripts/prueba_phaser.py` | Arnés de pruebas para Phaser con Playwright y SwiftShader |
 | `scripts/servidor.py` | Servidor local sin caché |
-| `assets/plantilla-canvas-plumin.html` | Plumín completo, plantilla para un juego Canvas nuevo |
-| `assets/ejemplo_sprites.py` | Sprites de Plumín escritos como texto |
+| `assets/plantilla-canvas-plumoncio.html` | Plumoncio completo, plantilla para un juego Canvas nuevo |
+| `assets/ejemplo_sprites.py` | Sprites de Plumoncio escritos como texto |
 
 ## Uso
 
@@ -31,4 +31,4 @@ Proyecto hermano: [zx-spriter](https://github.com/JoaquinSiabra/zx-spriter), par
 
 ## Autoría
 
-Joaquín Siabra ([@JoaquinSiabra](https://github.com/JoaquinSiabra)), con Claude como coautor. Plumín, sus sprites, niveles y sonidos son originales.
+Joaquín Siabra ([@JoaquinSiabra](https://github.com/JoaquinSiabra)), con Claude como coautor. Plumoncio, sus sprites, niveles y sonidos son originales.

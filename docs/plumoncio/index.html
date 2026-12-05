@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Plumín</title>
+<title>Plumoncio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Chakra+Petch:wght@400;600&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Chakra Petch
 .top h1{margin:0;font:400 clamp(20px,3.4vw,30px)/1.1 "Press Start 2P",monospace;color:var(--ye)}
 .top p{margin:0;color:var(--dim);font-size:16px}
 </style>
-<header class="top"><h1>Plumín</h1><p>Un pajarillo, semillas y avispas. Recógelas todas y vuelve al nido.</p></header>
+<header class="top"><h1>Plumoncio</h1><p>Un pajarillo, semillas y avispas. Recógelas todas y vuelve al nido.</p></header>
 
 <style>
 .case{max-width:900px;margin:0 auto;padding:0 max(4vw,14px) 28px}
@@ -45,7 +45,7 @@ canvas:focus-visible{box-shadow:0 0 0 3px var(--cy)}
 </style>
 <main class="case">
   <div class="bezel">
-    <div class="border" id="border"><canvas id="scr" width="256" height="192" tabindex="0" aria-label="Pantalla del juego Plumín"></canvas></div>
+    <div class="border" id="border"><canvas id="scr" width="256" height="192" tabindex="0" aria-label="Pantalla del juego Plumoncio"></canvas></div>
     <div class="bar"><span id="status">Pulsa espacio o toca la pantalla para empezar</span><span><button id="pause" type="button">Pausa</button><button id="mute" type="button">Sonido: sí</button></span></div>
     <div class="pad" aria-hidden="true"><div><button data-k="L" tabindex="-1">◀</button><button data-k="R" tabindex="-1">▶</button></div><button data-k="J" tabindex="-1">▲</button></div>
   </div>
@@ -145,7 +145,7 @@ const LV = [
 const layer = document.createElement('canvas'); layer.width = 256; layer.height = 192;
 let grid, lvl, seeds, nest, ens, P, level = 0, score = 0, lives = 3, hi = 0;
 let state = 'title', frame = 0, msgT = 0, msgTxt = '', deadT = 0, flashT = 0, flashCol = '', lastBorder = '', lastStatus = '';
-try { hi = +localStorage.getItem('plumin-hi') || 0; } catch (e) {}
+try { hi = +localStorage.getItem('plumoncio-hi') || 0; } catch (e) {}
 
 function load(i) {
   lvl = LV[i % LV.length];
@@ -172,7 +172,7 @@ const solid = (px, py) => 'GLB'.includes(tileAt(px, py));
 const hit = (ax, ay, aw, ah, bx, by, bw, bh) => ax < bx + bw && bx < ax + aw && ay < by + bh && by < ay + ah;
 const open = () => seeds.every(s => s.got);
 function flash(col, n) { flashCol = col; flashT = n; }
-function saveHi() { if (score > hi) { hi = score; try { localStorage.setItem('plumin-hi', hi); } catch (e) {} } }
+function saveHi() { if (score > hi) { hi = score; try { localStorage.setItem('plumoncio-hi', hi); } catch (e) {} } }
 
 function startGame() { score = 0; lives = 3; level = 0; load(0); showMsg('NIVEL 1: ' + lvl.name); snd('start'); }
 function showMsg(t) { state = 'msg'; msgT = 110; msgTxt = t; }
@@ -278,7 +278,7 @@ function box(t) {
 }
 function birdFrame(p) { return !p.gr ? (p.vy < 0 ? S.up : S.down) : ((p.anim >> 3) & 1 ? S.walk2 : S.walk1); }
 function drawTitle() {
-  ctr('PLUMIN', 26, C.Y, 16);
+  ctr('PLUMONCIO', 26, C.Y, 16);
   const f = (frame >> 4) & 1 ? S.up[0] : S.down[0];
   cx.drawImage(f, 112, 52 + Math.round(Math.sin(frame / 12) * 3), 32, 32);
   cx.drawImage(S.wasp[(frame >> 2) & 1][1], 40, 66); cx.drawImage(T.seed, 190, 70); cx.drawImage(T.seed, 204, 62);
